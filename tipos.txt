@@ -1,0 +1,2 @@
+1;Hortifruti;Por quilo;10.0
+2;Limpeza;Por unidade;12.6

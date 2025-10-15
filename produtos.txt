@@ -1,0 +1,3 @@
+2;detergente;15.0;2
+6;abacaxi;20.0;1
+7;cebola;17.5;1
